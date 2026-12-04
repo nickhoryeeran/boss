@@ -70,7 +70,6 @@ function render(d) {
     ${tile('Answered by AI', 'AI 已回复', k.answered_by_ai ?? 0, 'mi')}
     ${tile('Handed to staff', '转给员工', k.handed_to_staff ?? 0, 'am')}
     ${tile('Avg staff reply', '员工平均回复', fmt(k.avg_staff_reply_min), 'gr')}
-    ${tile('Overdue now', '已逾期', k.overdue_now ?? 0, 'or')}
   </div>
   <div class="grid">
     <div class="card"><h2>Staff response 员工回复 <span>(from message echoes · 30 days)</span></h2>
